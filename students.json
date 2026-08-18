@@ -1,0 +1,80 @@
+[
+    {
+        "student_id": "139",
+        "name": "Shrusti",
+        "age": 21,
+        "gender": "Female",
+        "branch": "CSE",
+        "semester": "6th",
+        "email": "sshrusti100@gmail.com",
+        "phone": "7123468998",
+        "marks": 92.0,
+        "attendance": 90.0,
+        "behaviour": "Excellent"
+    },
+    {
+        "student_id": "123",
+        "name": "Spoorthi",
+        "age": 20,
+        "gender": "Female",
+        "branch": "ET",
+        "semester": "3rd",
+        "email": "sspoorthi100@gmail.com",
+        "phone": "8088123451",
+        "marks": 92.0,
+        "attendance": 90.0,
+        "behaviour": "Excellent"
+    },
+    {
+        "student_id": "128",
+        "name": "sruu",
+        "age": 19,
+        "gender": "Female",
+        "branch": "CS",
+        "semester": "2nd",
+        "email": "sruu1232gmail.com",
+        "phone": "2314563245",
+        "marks": 90.0,
+        "attendance": 89.0,
+        "behaviour": "Excellent"
+    },
+    {
+        "student_id": "Spoorthi",
+        "name": "Spoorthi",
+        "age": 20,
+        "gender": "Female",
+        "branch": "ET",
+        "semester": "3rd",
+        "email": "sspoorthi90@gmail.com",
+        "phone": "3425167899",
+        "marks": 97.0,
+        "attendance": 90.0,
+        "behaviour": "Excellent"
+    },
+    {
+        "student_id": "139",
+        "name": "Shruuu",
+        "age": 20,
+        "gender": "Female",
+        "branch": "CSE",
+        "semester": "6th",
+        "email": "shruuu19@gmail.com",
+        "phone": "7234567899",
+        "marks": 94.0,
+        "attendance": 89.0,
+        "behaviour": "Good"
+    },
+    {
+        "student_id": "101",
+        "name": "Shrusti",
+        "age": 21,
+        "gender": "Female",
+        "branch": "CSE",
+        "semester": "6",
+        "email": "shrusti@gmail.com",
+        "phone": "9876543210",
+        "marks": 95,
+        "attendance": 92,
+        "behaviour": "Excellent"
+    }
+]
