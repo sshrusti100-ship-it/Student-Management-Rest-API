@@ -1,151 +1,187 @@
-Student Management REST API
+#  Student Management REST API
 
-Project Overview
+##  Project Overview
 
-Student Management REST API is a backend application developed using Python and Flask. The project is designed to manage student information through RESTful API endpoints.
+Student Management REST API is a backend application developed using **Python and Flask**.
 
-This application allows users to perform CRUD operations such as adding, viewing, updating, and deleting student records. JWT authentication is implemented to secure API access and allow only authenticated users to access protected resources.
+This project is used to manage student records through **RESTful API endpoints**.
 
-Features
+The application supports **CRUD operations** (Create, Read, Update, Delete) and uses **JWT Authentication** to secure API access.
 
-- Add new student details
-- View all student records
-- View student details by student ID
-- Update existing student information
-- Delete student records
-- JWT-based authentication for API security
-- JSON file-based data storage
-- API testing using Postman
+---
 
-Technologies Used
+#  Features
 
-- Python
-- Flask Framework
-- REST API
-- JWT Authentication
-- Postman
-- JSON File Handling
-- Visual Studio Code
+✅ Add new student details
 
-Project Structure
+✅ View all student records
 
-Student-Management-REST-API
+✅ View student details by ID
 
-│── app.py
-│── student.py
-│── operations.py
-│── students.json
-│── requirements.txt
-│── README.md
+✅ Update student information
 
-File Description
+✅ Delete student records
 
-app.py
+✅ JWT-based authentication
 
-Main Flask application file that contains:
+✅ JSON file-based data storage
+
+✅ API testing using Postman
+
+---
+
+# Technologies Used
+
+- **Python**
+- **Flask Framework**
+- **REST API**
+- **JWT Authentication**
+- **Postman**
+- **JSON File Handling**
+- **Visual Studio Code**
+
+---
+
+#  Project Structure
+
+---
+
+#  File Description
+
+## app.py
+
+Main Flask application file.
+
+It contains:
 
 - Flask server configuration
 - API routes
 - JWT authentication setup
 
-student.py
 
-Contains the Student class and student attributes used for managing student information.
+## student.py
 
-operations.py
+Contains the **Student class** and student attributes.
 
-Handles student data operations such as:
+
+## operations.py
+
+Handles student data operations:
 
 - Loading student records
 - Saving student records
-- Adding, updating, and deleting student details
+- Adding student details
+- Updating student details
+- Deleting student details
 
-students.json
 
-Stores student records in JSON format.
+## students.json
 
-How to Run the Project
+Stores student information in JSON format.
 
-Step 1: Install Required Packages
+---
 
-pip install -r requirements.txt
+#  How to Run the Project
 
-Step 2: Run Flask Application
+### Step 1: Install Required Packages
+### Step 2: Run Flask Application
+### Step 3: Test APIs
 
-python app.py
+Use **Postman** to test all API endpoints.
 
-Step 3: Test APIs
+---
 
-Use Postman to test API endpoints and verify responses.
+#  API Endpoints
 
-API Endpoints
+## Authentication
 
-Authentication
+### POST /login
 
-POST /login
+- Accepts username and password
+- Generates JWT access token
 
-- Accepts username and password.
-- Generates JWT access token for authenticated users.
 
-Student APIs
+## Student APIs
 
-GET /students
+### GET /students
 
-- Retrieves all student records.
+Fetch all student records.
 
-GET /students/<student_id>
 
-- Retrieves a specific student record using student ID.
+### GET /students/<student_id>
 
-POST /students
+Fetch student details using student ID.
 
-- Adds a new student record.
 
-PUT /students/<student_id>
+### POST /students
 
-- Updates existing student details.
+Add a new student record.
 
-DELETE /students/<student_id>
 
-- Deletes a student record.
+### PUT /students/<student_id>
 
-JWT Authentication
+Update existing student information.
 
-JWT (JSON Web Token) authentication is used to secure the student APIs.
 
-Authentication Flow:
+### DELETE /students/<student_id>
 
-1. User sends login credentials through the login API.
+Delete a student record.
+
+---
+
+#  JWT Authentication
+
+JWT (JSON Web Token) is used to secure the API.
+
+### Authentication Flow:
+
+1. User sends login credentials.
+
 2. Server verifies the credentials.
+
 3. Server generates an access token.
-4. The user sends the token in the Authorization header to access protected APIs.
 
-Key Concepts Implemented
+4. User sends the token to access protected APIs.
 
-- RESTful API architecture
-- CRUD operations
-- JSON-based data handling
-- API security using JWT Authentication
-- API testing using Postman
+---
 
-Future Work
+#  Key Concepts Implemented
 
-The following enhancements can be added in future versions:
+✅ RESTful API Architecture
 
-- Implement advanced error handling with proper status codes.
-- Replace JSON storage with a database system.
-- Add user registration and role-based authentication.
-- Implement JWT token expiry and refresh token functionality.
-- Develop a frontend interface for better user interaction.
-- Add API documentation using Swagger.
-- Deploy the application on a cloud platform.
+✅ CRUD Operations
 
-Developed By
+✅ JSON Data Handling
 
-Shrusti Mathpati
+✅ JWT Authentication
 
-Python Development Internship Project
+✅ API Testing using Postman
 
-License
+---
 
-This project is developed for educational and internship purposes.
+#  Future Enhancements
+
+The following improvements can be added in future:
+
+- Advanced error handling
+- Database integration
+- User registration system
+- Role-based authentication
+- JWT token expiry and refresh tokens
+- Frontend integration
+- API documentation using Swagger
+- Cloud deployment
+
+---
+
+#  Developed By
+
+**Shrusti Mathpati**
+
+**Python Development Internship Project**
+
+---
+
+#  License
+
+This project is developed for **educational and internship purposes**.
